@@ -1,0 +1,6 @@
+{
+  "name": "MY WORLD — Futuristik 3D Kelajak Shahri",
+  "description": "Interaktiv 3D kelajak shahri, uchuvchi transportlar, kun-tun almashinuvi va zamonaviy boshqaruv tizimiga ega veb-tajriba.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

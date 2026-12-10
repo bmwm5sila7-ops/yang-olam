@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#060B18" />
+  <path d="M32 10L44 26L38 52H26L20 26L32 10Z" fill="url(#towerGrad)" stroke="#38BDF8" stroke-width="2" />
+  <path d="M32 10V52" stroke="#A855F7" stroke-width="1.5" stroke-opacity="0.8" />
+  <circle cx="32" cy="14" r="3" fill="#38BDF8" />
+  <path d="M12 48H52" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" />
+  <defs>
+    <linearGradient id="towerGrad" x1="20" y1="10" x2="44" y2="52" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0EA5E9" stop-opacity="0.35" />
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0.6" />
+    </linearGradient>
+  </defs>
+</svg>
